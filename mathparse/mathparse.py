@@ -143,7 +143,7 @@ def is_word(word: str, language: str) -> bool:
 
 def to_number(val) -> Union[int, float, str, Decimal]:
     """
-    Convert a string to an int or float if possible.
+    Convert a value to an int or float if possible.
     """
     # If already a number (int, float, Decimal), return as-is
     if isinstance(val, (int, float, Decimal)):

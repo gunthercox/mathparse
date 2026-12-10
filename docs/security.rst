@@ -198,7 +198,9 @@ mathparse returns the string ``'undefined'`` for division by zero instead of rai
 
 **3. Validate Input Length**
 
-For production systems, consider limiting expression length and complexity to prevent resource exhaustion:
+``mathparse.parse()`` and ``mathparse.tokenize()`` reject expressions longer
+than 10,000 characters. Production systems can set a smaller limit and add
+application-specific complexity checks to prevent resource exhaustion:
 
 .. code-block:: python
 
